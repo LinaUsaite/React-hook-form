@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "name": "Lina",
+      "surname": "Usaite",
+      "age": 18,
+      "gender": "female",
+      "password": "password",
+      "id": "c5df"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
